@@ -1,0 +1,2829 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Aktivitas Fauna Cilik — Karya Nadira Salsabila, S.Pd</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS — Warm Editorial Notebook for Early Childhood (Ages 3–6)
+       ========================================================================== */
+    :root {
+      --paper-canvas: #FAF7F2;
+      --paper-card: #FFFDF9;
+      --paper-warm: #F4EFE6;
+      --paper-margin: #E9E1D3;
+      --ink-navy: #1E293B;
+      --ink-muted: #526071;
+      --sage: #2E6F5E;
+      --sage-dark: #215346;
+      --sage-tint: #EAF3EF;
+      --terracotta: #C86D3B;
+      --terracotta-dark: #9D5127;
+      --terracotta-tint: #FDF2EB;
+      --amber-soft: #FEF6E4;
+      --amber-border: #E8C57A;
+      --sky-tint: #EDF5FA;
+      --sky-border: #BDD8EA;
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+      --shadow-notebook:
+        0 10px 0 #DFD5C3,
+        0 24px 48px rgba(30, 41, 59, 0.11);
+      --shadow-card:
+        0 5px 0 #E2D8C6,
+        0 10px 20px rgba(30, 41, 59, 0.06);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-navy);
+      background-color: var(--paper-canvas);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(46, 111, 94, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 88% 14%, rgba(200, 109, 59, 0.08) 0%, transparent 45%),
+        radial-gradient(rgba(120, 113, 108, 0.15) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 22px 22px;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    .font-serif-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    /* Main App Container */
+    .app-shell {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .app-shell {
+        padding: 24px;
+      }
+    }
+
+    /* Editorial Notebook Sheet with Subtle Left Margin Rule */
+    .notebook-book {
+      position: relative;
+      background: linear-gradient(180deg, #FFFDF9 0%, #FAF6EE 100%);
+      border: 2px solid var(--paper-margin);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-notebook);
+      overflow: hidden;
+    }
+
+    /* Spiral Binding Strip at Top */
+    .spiral-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      padding: 10px 16px;
+      background: linear-gradient(180deg, #EFE7D8 0%, #F8F3E8 100%);
+      border-bottom: 2px dashed #D8CCB6;
+    }
+
+    .spiral-hole {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--paper-canvas);
+      border: 2px solid #B8A98E;
+      box-shadow: inset 0 2px 3px rgba(30, 41, 59, 0.16);
+    }
+
+    .notebook-body {
+      position: relative;
+      padding: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .notebook-body {
+        padding: 24px 28px;
+      }
+    }
+
+    /* Tactile Large Controls (>= 48px height) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.9rem;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.13s ease, box-shadow 0.13s ease, background-color 0.16s ease, opacity 0.16s ease;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: translateY(3px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      box-shadow: none !important;
+    }
+
+    .btn-sage {
+      background-color: var(--sage);
+      color: #FFFFFF;
+      border-color: var(--sage-dark);
+      box-shadow: 0 4px 0 var(--sage-dark);
+    }
+
+    .btn-sage:hover:not(:disabled) {
+      background-color: #275E50;
+    }
+
+    .btn-terracotta {
+      background-color: var(--terracotta);
+      color: #FFFFFF;
+      border-color: var(--terracotta-dark);
+      box-shadow: 0 4px 0 var(--terracotta-dark);
+    }
+
+    .btn-terracotta:hover:not(:disabled) {
+      background-color: #B65F30;
+    }
+
+    .btn-soft {
+      background-color: var(--paper-card);
+      color: var(--ink-navy);
+      border-color: #D8CEBC;
+      box-shadow: 0 3px 0 #D8CEBC;
+    }
+
+    .btn-soft:hover:not(:disabled) {
+      background-color: var(--paper-warm);
+    }
+
+    .btn-amber-soft {
+      background-color: var(--amber-soft);
+      color: #5C3A08;
+      border-color: var(--amber-border);
+      box-shadow: 0 3px 0 #DFB763;
+    }
+
+    .btn-amber-soft:hover:not(:disabled) {
+      background-color: #FCEEC9;
+    }
+
+    /* Header & Prominent Author Attribution */
+    .book-header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #EDE4D4;
+    }
+
+    @media (min-width: 768px) {
+      .book-header {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .attribution-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .tag-series {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--sage-tint);
+      color: var(--sage-dark);
+      border: 1.5px solid #B7D8C9;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-author {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--terracotta-tint);
+      color: #7D3B16;
+      border: 1.5px solid #E9BE9F;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .book-title {
+      margin: 0;
+      font-size: clamp(1.45rem, 3.2vw, 2.05rem);
+      font-weight: 700;
+      color: var(--ink-navy);
+      line-height: 1.2;
+    }
+
+    .book-subtitle {
+      margin: 5px 0 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .header-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .star-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 48px;
+      padding: 8px 14px;
+      border-radius: var(--radius-md);
+      background: var(--amber-soft);
+      border: 2px solid var(--amber-border);
+      color: #5C3A08;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    /* Quick Category Strip + Search/Filter Bar */
+    .toolbar-section {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .category-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .category-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-pill {
+      flex: 0 0 auto;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 2px solid #DDD2BE;
+      background: var(--paper-card);
+      color: var(--ink-navy);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .cat-pill.active {
+      background: var(--sage);
+      color: #FFFFFF;
+      border-color: var(--sage-dark);
+      box-shadow: 0 3px 0 var(--sage-dark);
+    }
+
+    .utility-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .utility-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .search-input {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 38px 10px 38px;
+      border-radius: var(--radius-md);
+      border: 2px solid #DDD2BE;
+      background: var(--paper-card);
+      color: var(--ink-navy);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--sage);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      font-size: 0.95rem;
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: none;
+      background: #EAE2D3;
+      color: var(--ink-navy);
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clear-search-btn.visible {
+      display: inline-flex;
+    }
+
+    .learning-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Live Spoken Narration Banner */
+    .narration-banner {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #F3F8F5 0%, #FDF7EC 100%);
+      border: 2px solid #C6DDD2;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .narration-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .narration-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .narration-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: var(--paper-card);
+      border: 2px solid #CBE0D6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .narration-avatar.speaking {
+      animation: pulseBadge 0.9s ease-in-out infinite;
+      border-color: var(--terracotta);
+      background: var(--terracotta-tint);
+    }
+
+    .narration-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .narration-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--ink-navy);
+    }
+
+    .spoken-phrase-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--terracotta);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .narration-sub {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* Page Heading & Cards Grid */
+    .page-meta-bar {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .page-heading {
+      margin: 0;
+      font-size: clamp(1.18rem, 2.4vw, 1.48rem);
+      font-weight: 700;
+      color: var(--ink-navy);
+    }
+
+    .page-counter-pill {
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--sky-tint);
+      border: 1.5px solid var(--sky-border);
+      color: #1D4ED8;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .animals-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .animals-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+    }
+
+    .animal-card {
+      background: var(--paper-card);
+      border: 2px solid #E4DAC8;
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .animal-card.active-card {
+      border-color: var(--sage);
+      box-shadow:
+        0 5px 0 var(--sage),
+        0 0 0 3px rgba(46, 111, 94, 0.18);
+    }
+
+    .card-top-badges {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .habitat-chip {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--sage-tint);
+      color: var(--sage-dark);
+      border: 1px solid #C2DDD1;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    .sound-chip {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--terracotta-tint);
+      color: #8E441B;
+      border: 1px solid #ECC4A8;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+
+    .card-hero-btn {
+      width: 100%;
+      background: linear-gradient(180deg, #FCF9F2 0%, #F5EFE3 100%);
+      border: 2px solid #EAE0CE;
+      border-radius: var(--radius-md);
+      padding: 12px 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.15s ease, transform 0.14s ease;
+    }
+
+    .card-hero-btn:hover {
+      background: linear-gradient(180deg, #F8F3E7 0%, #EFE6D6 100%);
+    }
+
+    .card-hero-btn:active {
+      transform: scale(0.985);
+    }
+
+    .animal-svg {
+      width: 108px;
+      height: 100px;
+      display: block;
+    }
+
+    @media (min-width: 640px) {
+      .animal-svg {
+        width: 118px;
+        height: 108px;
+      }
+    }
+
+    .animal-name {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink-navy);
+    }
+
+    .tap-hint {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    .animal-fact-box {
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: var(--paper-warm);
+      border: 1px solid #E8DEC9;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #334155;
+      line-height: 1.45;
+    }
+
+    .card-voice-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .card-voice-actions .btn-ini-hewan {
+      grid-column: 1 / -1;
+      min-height: 48px;
+      font-size: 0.92rem;
+    }
+
+    .card-voice-actions .btn-sub-voice {
+      min-height: 46px;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+    }
+
+    /* Quiz Section */
+    .quiz-panel {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .quiz-top-bar {
+      padding: 12px 14px;
+      border-radius: var(--radius-lg);
+      background: var(--sage-tint);
+      border: 2px solid #C5DFD3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .quiz-style-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .style-pill {
+      min-height: 42px;
+      padding: 7px 12px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid #C5DFD3;
+      background: #FFFFFF;
+      color: var(--ink-navy);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .style-pill.active {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      border-color: var(--terracotta-dark);
+    }
+
+    .quiz-prompt-card {
+      padding: 18px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #FFFDF8 0%, #F5F9F7 100%);
+      border: 2px solid #DFD5C3;
+      box-shadow: 0 4px 0 #E4DAC8;
+    }
+
+    .quiz-prompt-label {
+      margin: 0 0 6px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracotta-dark);
+    }
+
+    .quiz-prompt-text {
+      margin: 0;
+      font-size: clamp(1.12rem, 2.5vw, 1.42rem);
+      font-weight: 700;
+      color: var(--ink-navy);
+      line-height: 1.35;
+    }
+
+    .quiz-feedback-line {
+      margin: 8px 0 0;
+      min-height: 22px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--sage-dark);
+    }
+
+    .quiz-choices-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .quiz-choices-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .quiz-choice-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 16px 12px;
+      border-radius: var(--radius-lg);
+      background: var(--paper-card);
+      border: 2px solid #E2D8C6;
+      box-shadow: var(--shadow-card);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      transition: transform 0.14s ease, border-color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .quiz-choice-btn:hover:not(:disabled) {
+      border-color: var(--sage);
+      background: #FCFBF7;
+    }
+
+    .quiz-choice-btn.choice-correct {
+      background: #E7F6EE;
+      border-color: #15803D;
+      box-shadow: 0 5px 0 #15803D;
+    }
+
+    .quiz-choice-btn.choice-wrong {
+      background: #FEF2F2;
+      border-color: #DC2626;
+      opacity: 0.82;
+    }
+
+    .quiz-summary-card {
+      padding: 24px 18px;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(180deg, #FFF8E7 0%, #EEF7F2 100%);
+      border: 2px solid #E4C585;
+      text-align: center;
+    }
+
+    .quiz-summary-card h3 {
+      margin: 8px 0 6px;
+      font-size: 1.55rem;
+      color: var(--ink-navy);
+    }
+
+    .quiz-summary-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* Bottom Navigation & Footer */
+    .bottom-nav {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 2px solid #EDE4D4;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .page-nav-row {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .page-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .page-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      border: none;
+      background: #D6CCBA;
+      cursor: pointer;
+      padding: 0;
+      transition: all 0.18s ease;
+    }
+
+    .page-dot.active {
+      width: 26px;
+      background: var(--sage);
+    }
+
+    .book-footer {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--paper-warm);
+      border: 1.5px solid #E5DBC8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 640px) {
+      .book-footer {
+        flex-direction: row;
+        text-align: left;
+      }
+    }
+
+    .author-highlight {
+      color: var(--terracotta-dark);
+      font-weight: 800;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Animations */
+    @keyframes hopCard {
+      0% { transform: scale(1) translateY(0); }
+      30% { transform: scale(1.03, 0.97) translateY(2px); }
+      60% { transform: scale(0.99, 1.02) translateY(-5px); }
+      100% { transform: scale(1) translateY(0); }
+    }
+
+    @keyframes shakeCard {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      50% { transform: translateX(6px); }
+      75% { transform: translateX(-4px); }
+    }
+
+    @keyframes pulseBadge {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.09); }
+    }
+
+    .anim-hop {
+      animation: hopCard 0.48s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .anim-shake {
+      animation: shakeCard 0.38s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <section class="notebook-book" aria-label="Buku Aktivitas Fauna Cilik">
+      <!-- Notebook Spiral Binding -->
+      <div class="spiral-strip" aria-hidden="true">
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+        <span class="spiral-hole"></span>
+      </div>
+
+      <div class="notebook-body">
+        <!-- Header & Prominent Attribution -->
+        <header class="book-header">
+          <div>
+            <div class="attribution-row">
+              <span class="tag-series">🌿 Buku Aktivitas Fauna Cilik • Usia 3–6 Tahun</span>
+              <span class="tag-author">✍️ Karya Nadira Salsabila, S.Pd</span>
+            </div>
+            <h1 class="book-title font-serif-editorial">Buku Aktivitas Fauna Cilik</h1>
+            <p class="book-subtitle">
+              Belajar mengenal nama hewan dengan suara <strong>&ldquo;Ini [Nama Hewan]!, bunyinya begini...&rdquo;</strong>, bunyi tiruan, cerita singkat, dan kuis interaktif.
+            </p>
+          </div>
+
+          <div class="header-controls">
+            <div class="star-badge" title="Jumlah bintang terkumpul">
+              <span>⭐</span>
+              <span>Bintang: <strong id="starCountDisplay">0</strong></span>
+            </div>
+
+            <button
+              id="rewardPraiseBtn"
+              type="button"
+              class="btn btn-amber-soft"
+              title="Ucapkan apresiasi Maasyaallaah tabarakallaahh Sholih Sholihah"
+            >
+              <span>🌟</span>
+              <span>Reward Sholih</span>
+            </button>
+
+            <button
+              id="rateToggleBtn"
+              type="button"
+              class="btn btn-soft"
+              title="Ubah kecepatan suara bicara"
+            >
+              <span>🐢</span>
+              <span id="rateLabel">Suara: Pelan</span>
+            </button>
+
+            <button
+              id="soundToggleBtn"
+              type="button"
+              class="btn btn-sage"
+              aria-pressed="true"
+            >
+              <span id="soundIcon">🔊</span>
+              <span id="soundLabel">Suara ON</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Category Tabs, Search & Auto-Play Learning Controls -->
+        <section class="toolbar-section" aria-label="Navigasi kategori dan alat belajar">
+          <div class="toolbar-top">
+            <span id="progressSummaryText">0 dari 24 hewan sudah diperkenalkan</span>
+            <span id="voiceStatusText">Bahasa Indonesia (id-ID)</span>
+          </div>
+
+          <div id="categoryStrip" class="category-strip" role="tablist" aria-label="Halaman kategori fauna"></div>
+
+          <div class="utility-row">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input
+                id="searchInput"
+                type="search"
+                class="search-input"
+                placeholder="Cari nama hewan, misal: gajah, kucing, penyu..."
+                aria-label="Cari nama hewan"
+              />
+              <button
+                id="clearSearchBtn"
+                type="button"
+                class="clear-search-btn"
+                aria-label="Hapus pencarian"
+              >
+                ✕
+              </button>
+            </div>
+
+            <div class="learning-tools">
+              <button id="autoTourBtn" type="button" class="btn btn-amber-soft">
+                <span id="autoTourIcon">▶️</span>
+                <span id="autoTourLabel">Putar Halaman Ini</span>
+              </button>
+              <button id="testSpeechBtn" type="button" class="btn btn-soft" title="Uji suara bicara di HP">
+                <span>🗣️</span>
+                <span>Tes Suara</span>
+              </button>
+              <button id="repeatBannerBtn" type="button" class="btn btn-soft" disabled>
+                <span>🔁</span>
+                <span>Ulangi</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Live Spoken Narration Feedback Banner -->
+        <section class="narration-banner" aria-live="polite">
+          <div class="narration-left">
+            <div id="narrationAvatar" class="narration-avatar">🐾</div>
+            <div>
+              <div class="narration-title-row">
+                <p id="narrationTitle" class="narration-title">Selamat Datang di Buku Aktivitas Fauna Cilik!</p>
+                <span id="spokenPill" class="spoken-phrase-pill hidden"></span>
+              </div>
+              <p id="narrationDetail" class="narration-sub">
+                Sentuh gambar hewan atau tekan <strong>&ldquo;Ini [Hewan]!, Bunyinya Begini&rdquo;</strong> untuk mendengar nama dan bunyinya berurutan.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- LEARNING MODE -->
+        <section id="learnView" aria-label="Halaman belajar hewan">
+          <div class="page-meta-bar">
+            <h2 id="pageTitleDisplay" class="page-heading font-serif-editorial">
+              Sahabat Sekitar &amp; Ternak
+            </h2>
+            <span id="pageBadgeDisplay" class="page-counter-pill">Halaman 1 dari 6</span>
+          </div>
+
+          <div id="animalsGrid" class="animals-grid"></div>
+        </section>
+
+        <!-- QUIZ MODE -->
+        <section id="quizView" class="quiz-panel hidden" aria-label="Kuis suara dan tebak hewan">
+          <div class="quiz-top-bar">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span id="quizRoundBadge" class="page-counter-pill">Ronde 1 / 8</span>
+              <span id="quizScoreBadge" class="star-badge" style="min-height:38px;padding:4px 12px;">
+                ⭐ Skor: <strong id="quizScoreDisplay">0</strong>
+              </span>
+            </div>
+
+            <div class="quiz-style-row" role="group" aria-label="Gaya soal kuis">
+              <button type="button" class="style-pill active" data-quiz-style="mixed">Campuran Seru</button>
+              <button type="button" class="style-pill" data-quiz-style="sound">Tebak Suara</button>
+              <button type="button" class="style-pill" data-quiz-style="habitat">Tebak Habitat</button>
+            </div>
+
+            <button id="listenAgainQuizBtn" type="button" class="btn btn-amber-soft">
+              <span>🔊</span>
+              <span>Dengar Lagi</span>
+            </button>
+          </div>
+
+          <div class="quiz-prompt-card">
+            <p class="quiz-prompt-label">Dengarkan Pertanyaan Suara</p>
+            <h2 id="quizPromptHeading" class="quiz-prompt-text font-serif-editorial">
+              Dengarkan baik-baik! Hewan manakah yang bernama Gajah? Suaranya pritt!
+            </h2>
+            <p id="quizFeedbackText" class="quiz-feedback-line">
+              Pilih salah satu dari 3 kartu gambar hewan di bawah ini ya!
+            </p>
+          </div>
+
+          <div id="quizChoicesGrid" class="quiz-choices-grid"></div>
+
+          <div id="quizSummaryBox" class="quiz-summary-card hidden">
+            <div style="font-size:2.4rem;" aria-hidden="true">🌟🏆🌟</div>
+            <h3 class="font-serif-editorial">Hebat Sekali! Kuis Selesai!</h3>
+            <p id="quizSummaryScore" style="margin:0;font-size:1.05rem;font-weight:800;color:#7D3B16;"></p>
+            <p id="quizSummaryNote" style="margin:8px auto 0;max-width:460px;font-size:0.88rem;font-weight:600;color:#475569;line-height:1.5;"></p>
+            <div class="quiz-summary-actions">
+              <button id="playQuizAgainBtn" type="button" class="btn btn-sage">
+                <span>🔄</span>
+                <span>Main Lagi</span>
+              </button>
+              <button id="returnToBookBtn" type="button" class="btn btn-soft">
+                <span>📖</span>
+                <span>Kembali ke Buku</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav" aria-label="Navigasi halaman buku">
+          <div class="page-nav-row">
+            <button id="prevPageBtn" type="button" class="btn btn-soft">
+              <span>⬅️</span>
+              <span>Sebelumnya</span>
+            </button>
+
+            <div id="pageDots" class="page-dots" aria-label="Nomor halaman"></div>
+
+            <button id="nextPageBtn" type="button" class="btn btn-soft">
+              <span>Selanjutnya</span>
+              <span>➡️</span>
+            </button>
+          </div>
+
+          <button id="toggleModeBtn" type="button" class="btn btn-terracotta" style="width:100%;">
+            <span id="toggleModeIcon">🎯</span>
+            <span id="toggleModeLabel">Buka Kuis Suara &amp; Tebak Hewan</span>
+          </button>
+        </nav>
+
+        <!-- Footer Attribution -->
+        <footer class="book-footer">
+          <span>Buku Aktivitas Fauna Cilik • Media Belajar Interaktif Anak Usia Dini</span>
+          <span class="author-highlight">Karya Nadira Salsabila, S.Pd</span>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    /* ========================================================================
+       1. FAUNA DATA (6 Thematic Pages = 24 Animals)
+       ======================================================================== */
+    const FAUNA_PAGES = [
+      {
+        id: 'sahabat-sekitar',
+        shortName: '1. Peliharaan & Ternak',
+        title: 'Hewan Peliharaan & Ternak',
+        animals: [
+          {
+            id: 'kucing',
+            name: 'Kucing',
+            introPhrase: 'Ini kucing!',
+            soundWord: 'meong',
+            soundLabel: 'Meong!',
+            habitat: 'Sekitar Rumah',
+            story: 'Kucing punya bulu lembut, kumis lentik, dan suka mengeong manja.',
+            synth: 'meow',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M88 78 Q108 62 101 44" fill="none" stroke="#E07A3E" stroke-width="7.5" stroke-linecap="round"/>
+                <ellipse cx="60" cy="75" rx="24" ry="19" fill="#F4A261" stroke="#3E2723" stroke-width="2.8"/>
+                <ellipse cx="60" cy="78" rx="13" ry="11" fill="#FFF3E0"/>
+                <polygon points="34,43 29,18 52,32" fill="#F4A261" stroke="#3E2723" stroke-width="2.8" stroke-linejoin="round"/>
+                <polygon points="36,39 33,24 48,33" fill="#F8BBD0"/>
+                <polygon points="86,43 91,18 68,32" fill="#F4A261" stroke="#3E2723" stroke-width="2.8" stroke-linejoin="round"/>
+                <polygon points="84,39 87,24 72,33" fill="#F8BBD0"/>
+                <ellipse cx="60" cy="47" rx="26" ry="21" fill="#F6B26B" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="49" cy="46" r="4.8" fill="#1E293B"/><circle cx="47.4" cy="44.4" r="1.7" fill="#FFF"/>
+                <circle cx="71" cy="46" r="4.8" fill="#1E293B"/><circle cx="69.4" cy="44.4" r="1.7" fill="#FFF"/>
+                <polygon points="57,51 63,51 60,55" fill="#E56B6F"/>
+                <path d="M54 57 Q57 61 60 56 Q63 61 66 57" fill="none" stroke="#3E2723" stroke-width="2.3" stroke-linecap="round"/>
+              </svg>`
+          },
+          {
+            id: 'anjing',
+            name: 'Anjing',
+            introPhrase: 'Ini anjing!',
+            soundWord: 'guk-guk',
+            soundLabel: 'Guk-guk!',
+            habitat: 'Sekitar Rumah',
+            story: 'Anjing senang bermain di halaman dan menggoyangkan ekor tanda gembira.',
+            synth: 'bark',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M84 74 Q105 60 98 44" fill="none" stroke="#B5653B" stroke-width="7" stroke-linecap="round"/>
+                <ellipse cx="60" cy="75" rx="24" ry="18.5" fill="#D48C5E" stroke="#3E2723" stroke-width="2.8"/>
+                <ellipse cx="32" cy="48" rx="8.5" ry="17" transform="rotate(14 32 48)" fill="#B5653B" stroke="#3E2723" stroke-width="2.6"/>
+                <ellipse cx="88" cy="48" rx="8.5" ry="17" transform="rotate(-14 88 48)" fill="#B5653B" stroke="#3E2723" stroke-width="2.6"/>
+                <ellipse cx="60" cy="48" rx="24.5" ry="20" fill="#E7B38A" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="50" cy="45" r="4.5" fill="#1E293B"/><circle cx="48.5" cy="43.5" r="1.6" fill="#FFF"/>
+                <circle cx="70" cy="45" r="4.5" fill="#1E293B"/><circle cx="68.5" cy="43.5" r="1.6" fill="#FFF"/>
+                <ellipse cx="60" cy="54" rx="4.8" ry="3.3" fill="#3E2723"/>
+                <path d="M57 60 Q60 66 63 60 Z" fill="#F28482" stroke="#3E2723" stroke-width="1.8"/>
+              </svg>`
+          },
+          {
+            id: 'sapi',
+            name: 'Sapi',
+            introPhrase: 'Ini sapi!',
+            soundWord: 'mooo',
+            soundLabel: 'Mooo!',
+            habitat: 'Padang Ternak',
+            story: 'Sapi suka makan rumput hijau segar dan menghasilkan susu untuk kita.',
+            synth: 'moo',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="35" ry="6" fill="#E6DEC8"/>
+                <path d="M40 27 Q36 17 45 21" fill="none" stroke="#C88A3B" stroke-width="4.5" stroke-linecap="round"/>
+                <path d="M80 27 Q84 17 75 21" fill="none" stroke="#C88A3B" stroke-width="4.5" stroke-linecap="round"/>
+                <ellipse cx="29" cy="38" rx="8.5" ry="5" transform="rotate(-18 29 38)" fill="#FFF" stroke="#334155" stroke-width="2.5"/>
+                <ellipse cx="91" cy="38" rx="8.5" ry="5" transform="rotate(18 91 38)" fill="#FFF" stroke="#334155" stroke-width="2.5"/>
+                <ellipse cx="60" cy="75" rx="27" ry="19" fill="#FFF" stroke="#334155" stroke-width="2.8"/>
+                <path d="M68 63 Q82 63 82 74 Q82 83 70 83 Z" fill="#475569"/>
+                <rect x="35" y="25" width="50" height="42" rx="19" fill="#FFF" stroke="#334155" stroke-width="2.8"/>
+                <circle cx="48" cy="42" r="4.5" fill="#1E293B"/><circle cx="46.5" cy="40.6" r="1.6" fill="#FFF"/>
+                <circle cx="72" cy="42" r="4.5" fill="#1E293B"/><circle cx="70.5" cy="40.6" r="1.6" fill="#FFF"/>
+                <ellipse cx="60" cy="58" rx="18" ry="10" fill="#FBCFE8" stroke="#334155" stroke-width="2.3"/>
+                <circle cx="53" cy="58" r="2.6" fill="#9D174D"/><circle cx="67" cy="58" r="2.6" fill="#9D174D"/>
+              </svg>`
+          },
+          {
+            id: 'kambing',
+            name: 'Kambing',
+            introPhrase: 'Ini kambing!',
+            soundWord: 'mbek',
+            soundLabel: 'Mbek!',
+            habitat: 'Padang Ternak',
+            story: 'Kambing punya janggut kecil lucu, tanduk melengkung, dan berbunyi mbek.',
+            synth: 'goat',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M46 28 Q38 14 48 12" fill="none" stroke="#8D6E63" stroke-width="4" stroke-linecap="round"/>
+                <path d="M74 28 Q82 14 72 12" fill="none" stroke="#8D6E63" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="29" cy="40" rx="8.5" ry="4.8" transform="rotate(-16 29 40)" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.4"/>
+                <ellipse cx="91" cy="40" rx="8.5" ry="4.8" transform="rotate(16 91 40)" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.4"/>
+                <ellipse cx="60" cy="75" rx="25" ry="18" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.8"/>
+                <ellipse cx="60" cy="48" rx="21" ry="18.5" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="51" cy="46" r="4.2" fill="#1E293B"/><circle cx="49.7" cy="44.6" r="1.5" fill="#FFF"/>
+                <circle cx="69" cy="46" r="4.2" fill="#1E293B"/><circle cx="67.7" cy="44.6" r="1.5" fill="#FFF"/>
+                <path d="M56 54 L64 54 L60 58 Z" fill="#D4A373"/>
+                <path d="M57 65 Q60 74 63 65" fill="none" stroke="#8D6E63" stroke-width="3.2" stroke-linecap="round"/>
+              </svg>`
+          }
+        ]
+      },
+      {
+        id: 'rimba-padang',
+        shortName: '2. Hewan Darat',
+        title: 'Hewan Darat',
+        animals: [
+          {
+            id: 'gajah',
+            name: 'Gajah',
+            introPhrase: 'Ini gajah!',
+            soundWord: 'pritt',
+            soundLabel: 'Pritt...!',
+            habitat: 'Rimba & Padang',
+            story: 'Ini gajah! Gajah punya belalai panjang dan telinga lebar seperti kipas.',
+            synth: 'trumpet',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="35" ry="6" fill="#E6DEC8"/>
+                <ellipse cx="29" cy="50" rx="15" ry="20" fill="#9BB5CE" stroke="#263238" stroke-width="2.8"/>
+                <ellipse cx="31" cy="50" rx="8.5" ry="12" fill="#DCE6F0"/>
+                <ellipse cx="91" cy="50" rx="15" ry="20" fill="#9BB5CE" stroke="#263238" stroke-width="2.8"/>
+                <ellipse cx="89" cy="50" rx="8.5" ry="12" fill="#DCE6F0"/>
+                <ellipse cx="60" cy="76" rx="26.5" ry="19" fill="#A9C2D9" stroke="#263238" stroke-width="2.8"/>
+                <circle cx="60" cy="48" r="21" fill="#C4D8EA" stroke="#263238" stroke-width="2.8"/>
+                <path d="M60 54 Q60 76 75 74 Q82 72 80 65" fill="none" stroke="#263238" stroke-width="10" stroke-linecap="round"/>
+                <path d="M60 54 Q60 76 75 74 Q82 72 80 65" fill="none" stroke="#E6EFF7" stroke-width="5.5" stroke-linecap="round"/>
+                <circle cx="51" cy="45" r="4.3" fill="#1E293B"/><circle cx="49.7" cy="43.6" r="1.5" fill="#FFF"/>
+                <circle cx="69" cy="45" r="4.3" fill="#1E293B"/><circle cx="67.7" cy="43.6" r="1.5" fill="#FFF"/>
+              </svg>`
+          },
+          {
+            id: 'singa',
+            name: 'Singa',
+            introPhrase: 'Ini singa!',
+            soundWord: 'roaar',
+            soundLabel: 'Roaar!',
+            habitat: 'Padang Rumput',
+            story: 'Singa memiliki surai lebat melingkar dan suara auman yang gagah.',
+            synth: 'roar',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <ellipse cx="60" cy="79" rx="22.5" ry="16.5" fill="#F4A261" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="60" cy="48" r="28" fill="#C86D3B" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="60" cy="49" r="19" fill="#F9C74F" stroke="#3E2723" stroke-width="2.5"/>
+                <circle cx="43" cy="32" r="6" fill="#F9C74F" stroke="#3E2723" stroke-width="2.3"/>
+                <circle cx="77" cy="32" r="6" fill="#F9C74F" stroke="#3E2723" stroke-width="2.3"/>
+                <circle cx="52" cy="47" r="4.3" fill="#1E293B"/><circle cx="50.7" cy="45.6" r="1.5" fill="#FFF"/>
+                <circle cx="68" cy="47" r="4.3" fill="#1E293B"/><circle cx="66.7" cy="45.6" r="1.5" fill="#FFF"/>
+                <polygon points="56,52 64,52 60,57" fill="#9D5127"/>
+              </svg>`
+          },
+          {
+            id: 'jerapah',
+            name: 'Jerapah',
+            introPhrase: 'Ini jerapah!',
+            soundWord: 'hmm-hmm',
+            soundLabel: 'Hmm-hmm!',
+            habitat: 'Padang Rumput',
+            story: 'Jerapah punya leher panjang menjulang untuk memetik daun di puncak pohon.',
+            synth: 'giraffe',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <line x1="51" y1="28" x2="49" y2="16" stroke="#8D6E63" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="49" cy="15" r="3.8" fill="#C86D3B" stroke="#3E2723" stroke-width="2"/>
+                <line x1="69" y1="28" x2="71" y2="16" stroke="#8D6E63" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="71" cy="15" r="3.8" fill="#C86D3B" stroke="#3E2723" stroke-width="2"/>
+                <rect x="49" y="36" width="22" height="44" rx="10" fill="#F9C74F" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="57" cy="50" r="3.3" fill="#C86D3B"/><circle cx="64" cy="63" r="3.5" fill="#C86D3B"/>
+                <ellipse cx="60" cy="80" rx="25" ry="15" fill="#F9C74F" stroke="#3E2723" stroke-width="2.8"/>
+                <ellipse cx="60" cy="36" rx="18" ry="13" fill="#FCE181" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="52" cy="34" r="4" fill="#1E293B"/><circle cx="50.8" cy="32.7" r="1.4" fill="#FFF"/>
+                <circle cx="68" cy="34" r="4" fill="#1E293B"/><circle cx="66.8" cy="32.7" r="1.4" fill="#FFF"/>
+              </svg>`
+          },
+          {
+            id: 'rusa',
+            name: 'Rusa',
+            introPhrase: 'Ini rusa!',
+            soundWord: 'ngik-ngik',
+            soundLabel: 'Ngik-ngik!',
+            habitat: 'Rimba',
+            story: 'Rusa berlari anggun di hutan rimbun dan memiliki tanduk bercabang indah.',
+            synth: 'deer',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M46 31 L42 17 M43 23 L36 19 M44 21 L49 15" fill="none" stroke="#8D6E63" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M74 31 L78 17 M77 23 L84 19 M76 21 L71 15" fill="none" stroke="#8D6E63" stroke-width="3.2" stroke-linecap="round"/>
+                <ellipse cx="60" cy="76" rx="24.5" ry="18" fill="#E08E45" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="52" cy="74" r="2.5" fill="#FFF3E0"/><circle cx="62" cy="77" r="2.5" fill="#FFF3E0"/><circle cx="70" cy="73" r="2.5" fill="#FFF3E0"/>
+                <ellipse cx="60" cy="49" rx="21" ry="18.5" fill="#F2A65A" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="51" cy="47" r="4.2" fill="#1E293B"/><circle cx="49.7" cy="45.6" r="1.5" fill="#FFF"/>
+                <circle cx="69" cy="47" r="4.2" fill="#1E293B"/><circle cx="67.7" cy="45.6" r="1.5" fill="#FFF"/>
+                <circle cx="60" cy="56" r="3.3" fill="#3E2723"/>
+              </svg>`
+          }
+        ]
+      },
+      {
+        id: 'langit-pepohonan',
+        shortName: '3. Burung & Langit',
+        title: 'Burung & Pepohonan',
+        animals: [
+          {
+            id: 'burung-hantu',
+            name: 'Burung Hantu',
+            introPhrase: 'Ini burung hantu!',
+            soundWord: 'huu-huu',
+            soundLabel: 'Huu-huu!',
+            habitat: 'Pepohonan',
+            story: 'Ini burung hantu! Matanya bulat besar dan ia berbunyi huu-huu di dahan pohon.',
+            synth: 'owl',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <polygon points="36,34 32,20 48,29" fill="#5C7CFA" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/>
+                <polygon points="84,34 88,20 72,29" fill="#5C7CFA" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/>
+                <ellipse cx="60" cy="60" rx="27" ry="30" fill="#748FFC" stroke="#1E293B" stroke-width="2.8"/>
+                <ellipse cx="60" cy="74" rx="16" ry="13" fill="#EDF2FF"/>
+                <circle cx="48" cy="48" r="9.8" fill="#FFF" stroke="#1E293B" stroke-width="2.5"/><circle cx="48" cy="48" r="4.8" fill="#1E293B"/>
+                <circle cx="72" cy="48" r="9.8" fill="#FFF" stroke="#1E293B" stroke-width="2.5"/><circle cx="72" cy="48" r="4.8" fill="#1E293B"/>
+                <polygon points="56,55 64,55 60,63" fill="#F59F00" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+              </svg>`
+          },
+          {
+            id: 'merak',
+            name: 'Merak',
+            introPhrase: 'Ini merak!',
+            soundWord: 'ngaoo',
+            soundLabel: 'Ngaoo!',
+            habitat: 'Pepohonan',
+            story: 'Merak punya bulu ekor indah berwarna hijau kebiruan seperti kipas pelangi.',
+            synth: 'peacock',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M62 72 Q96 26 104 68 Q84 90 62 82 Z" fill="#2B8A78" stroke="#1E293B" stroke-width="2.6"/>
+                <circle cx="88" cy="48" r="6" fill="#3B82F6"/><circle cx="94" cy="66" r="6" fill="#EAB308"/><circle cx="80" cy="74" r="6" fill="#3B82F6"/>
+                <ellipse cx="52" cy="74" rx="21" ry="16" fill="#2E6F5E" stroke="#1E293B" stroke-width="2.8"/>
+                <circle cx="42" cy="46" r="14.5" fill="#2E6F5E" stroke="#1E293B" stroke-width="2.8"/>
+                <line x1="42" y1="31" x2="42" y2="20" stroke="#2E6F5E" stroke-width="2.6"/><circle cx="42" cy="19" r="3.5" fill="#F59F00"/>
+                <polygon points="28,46 19,50 28,53" fill="#F59F00" stroke="#1E293B" stroke-width="2.2"/>
+                <circle cx="39" cy="44" r="3.8" fill="#FFF"/><circle cx="39" cy="44" r="2" fill="#1E293B"/>
+              </svg>`
+          },
+          {
+            id: 'tupai',
+            name: 'Tupai',
+            introPhrase: 'Ini tupai!',
+            soundWord: 'cit-cit',
+            soundLabel: 'Cit-cit!',
+            habitat: 'Pepohonan',
+            story: 'Tupai lincah melompat di ranting pohon dan punya ekor mengembang lucu.',
+            synth: 'squirrel',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M74 78 Q106 72 98 42 Q90 24 76 40 Q84 56 70 68 Z" fill="#C86D3B" stroke="#3E2723" stroke-width="2.6"/>
+                <ellipse cx="56" cy="74" rx="21" ry="17" fill="#D9824B" stroke="#3E2723" stroke-width="2.8"/>
+                <ellipse cx="48" cy="49" rx="18.5" ry="16.5" fill="#E59866" stroke="#3E2723" stroke-width="2.8"/>
+                <polygon points="36,34 33,21 46,30" fill="#D9824B" stroke="#3E2723" stroke-width="2.4"/>
+                <polygon points="58,34 62,21 66,32" fill="#D9824B" stroke="#3E2723" stroke-width="2.4"/>
+                <circle cx="42" cy="48" r="4" fill="#1E293B"/><circle cx="40.8" cy="46.6" r="1.4" fill="#FFF"/>
+                <circle cx="33" cy="54" r="2.8" fill="#3E2723"/>
+              </svg>`
+          },
+          {
+            id: 'kupu-kupu',
+            name: 'Kupu-Kupu',
+            introPhrase: 'Ini kupu-kupu!',
+            soundWord: 'kepak-kepak',
+            soundLabel: 'Kepak-kepak!',
+            habitat: 'Taman & Langit',
+            story: 'Kupu-kupu terbang ringan mengepakkan sayap cantik di dekat bunga mekar.',
+            synth: 'butterfly',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <path d="M56 32 Q44 16 36 22" fill="none" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M64 32 Q76 16 84 22" fill="none" stroke="#3E2723" stroke-width="2.5" stroke-linecap="round"/>
+                <ellipse cx="37" cy="48" rx="21" ry="16" transform="rotate(-16 37 48)" fill="#F28482" stroke="#3E2723" stroke-width="2.6"/>
+                <circle cx="34" cy="47" r="6.2" fill="#FCE181"/>
+                <ellipse cx="83" cy="48" rx="21" ry="16" transform="rotate(16 83 48)" fill="#F28482" stroke="#3E2723" stroke-width="2.6"/>
+                <circle cx="86" cy="47" r="6.2" fill="#FCE181"/>
+                <ellipse cx="41" cy="70" rx="14.5" ry="11.5" transform="rotate(14 41 70)" fill="#9BB5CE" stroke="#3E2723" stroke-width="2.5"/>
+                <ellipse cx="79" cy="70" rx="14.5" ry="11.5" transform="rotate(-14 79 70)" fill="#9BB5CE" stroke="#3E2723" stroke-width="2.5"/>
+                <rect x="55.5" y="34" width="9" height="44" rx="4.5" fill="#3E2723"/>
+                <circle cx="60" cy="33" r="6.2" fill="#3E2723"/>
+              </svg>`
+          }
+        ]
+      },
+      {
+        id: 'laut-perairan',
+        shortName: '4. Hewan Air & Laut',
+        title: 'Hewan Air & Laut',
+        animals: [
+          {
+            id: 'lumba-lumba',
+            name: 'Lumba-Lumba',
+            introPhrase: 'Ini lumba-lumba!',
+            soundWord: 'klik-klik',
+            soundLabel: 'Klik-klik!',
+            habitat: 'Laut Biru',
+            story: 'Ini lumba-lumba! Ia ramah, suka melompat di ombak, dan bersuara klik-klik.',
+            synth: 'dolphin',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <path d="M22 93 Q41 86 60 93 Q79 100 98 93" fill="none" stroke="#4EA8DE" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M56 38 Q64 20 72 39 Z" fill="#5FA8D3" stroke="#1E3A5F" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M84 62 L105 49 L101 64 L106 76 Z" fill="#5FA8D3" stroke="#1E3A5F" stroke-width="2.4" stroke-linejoin="round"/>
+                <ellipse cx="58" cy="60" rx="29" ry="19" transform="rotate(-10 58 60)" fill="#5FA8D3" stroke="#1E3A5F" stroke-width="2.8"/>
+                <path d="M34 65 Q54 74 82 64" fill="none" stroke="#E0F2FE" stroke-width="6.5" stroke-linecap="round"/>
+                <circle cx="46" cy="52" r="4.3" fill="#1E293B"/><circle cx="44.7" cy="50.7" r="1.5" fill="#FFF"/>
+              </svg>`
+          },
+          {
+            id: 'paus',
+            name: 'Paus',
+            introPhrase: 'Ini paus!',
+            soundWord: 'wooo-wooo',
+            soundLabel: 'Wooo-wooo!',
+            habitat: 'Laut Lepas',
+            story: 'Paus bertubuh besar dan berenang tenang menyemprotkan air di lautan luas.',
+            synth: 'whale',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <path d="M20 94 Q40 87 60 94 Q80 101 100 94" fill="none" stroke="#4EA8DE" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M86 64 Q104 46 106 60 Q96 66 88 68 Z" fill="#457B9D" stroke="#1D3557" stroke-width="2.5"/>
+                <ellipse cx="56" cy="60" rx="32" ry="22" fill="#457B9D" stroke="#1D3557" stroke-width="2.8"/>
+                <path d="M28 66 Q52 78 82 66" fill="none" stroke="#F1FAEE" stroke-width="7.5" stroke-linecap="round"/>
+                <circle cx="41" cy="55" r="4.2" fill="#1E293B"/><circle cx="39.8" cy="53.7" r="1.5" fill="#FFF"/>
+              </svg>`
+          },
+          {
+            id: 'penyu',
+            name: 'Penyu',
+            introPhrase: 'Ini penyu!',
+            soundWord: 'blub-blub',
+            soundLabel: 'Blub-blub!',
+            habitat: 'Laut & Pantai',
+            story: 'Penyu punya tempurung kuat dan sirip depan panjang untuk berenang di laut.',
+            synth: 'bubble',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="96" rx="35" ry="6" fill="#E6DEC8"/>
+                <path d="M36 62 L18 76 L28 84 L44 68 Z" fill="#52B788" stroke="#1B4332" stroke-width="2.5"/>
+                <path d="M84 62 L102 76 L92 84 L76 68 Z" fill="#52B788" stroke="#1B4332" stroke-width="2.5"/>
+                <circle cx="36" cy="46" r="11" fill="#74C69D" stroke="#1B4332" stroke-width="2.6"/>
+                <circle cx="33" cy="44" r="3.4" fill="#1E293B"/>
+                <path d="M42 68 Q62 34 86 68 Z" fill="#2E6F5E" stroke="#1B4332" stroke-width="2.8" stroke-linejoin="round"/>
+              </svg>`
+          },
+          {
+            id: 'ikan-badut',
+            name: 'Ikan Badut',
+            introPhrase: 'Ini ikan badut!',
+            soundWord: 'blub-blub',
+            soundLabel: 'Blub-blub!',
+            habitat: 'Terumbu Karang',
+            story: 'Ikan badut berwarna oranye cerah dengan garis putih seperti memakai baju badut.',
+            synth: 'bubble',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <polygon points="84,56 105,40 101,56 105,72" fill="#E07A3E" stroke="#3E2723" stroke-width="2.6" stroke-linejoin="round"/>
+                <ellipse cx="60" cy="56" rx="27" ry="20.5" fill="#F48442" stroke="#3E2723" stroke-width="2.8"/>
+                <path d="M48 37 Q52 56 48 75" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/>
+                <path d="M68 38 Q71 56 68 74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+                <circle cx="41" cy="51" r="4.4" fill="#1E293B"/><circle cx="39.7" cy="49.7" r="1.5" fill="#FFF"/>
+              </svg>`
+          }
+        ]
+      },
+      {
+        id: 'sahabat-kecil-amfibi',
+        shortName: '5. Serangga & Sahabat Kecil',
+        title: 'Serangga & Sahabat Kecil',
+        animals: [
+          {
+            id: 'katak',
+            name: 'Katak',
+            introPhrase: 'Ini katak!',
+            soundWord: 'krok-krok',
+            soundLabel: 'Krok-krok!',
+            habitat: 'Kolam & Darat',
+            story: 'Katak pandai melompat jauh di tepi kolam dan berbunyi krok-krok.',
+            synth: 'ribbit',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="35" ry="6" fill="#E6DEC8"/>
+                <ellipse cx="30" cy="84" rx="11" ry="6" transform="rotate(-12 30 84)" fill="#52B788" stroke="#1B4332" stroke-width="2.6"/>
+                <ellipse cx="90" cy="84" rx="11" ry="6" transform="rotate(12 90 84)" fill="#52B788" stroke="#1B4332" stroke-width="2.6"/>
+                <ellipse cx="60" cy="73" rx="26" ry="18" fill="#74C69D" stroke="#1B4332" stroke-width="2.8"/>
+                <circle cx="44" cy="42" r="9.5" fill="#74C69D" stroke="#1B4332" stroke-width="2.6"/><circle cx="44" cy="42" r="4.8" fill="#FFF"/><circle cx="44" cy="42" r="2.8" fill="#1E293B"/>
+                <circle cx="76" cy="42" r="9.5" fill="#74C69D" stroke="#1B4332" stroke-width="2.6"/><circle cx="76" cy="42" r="4.8" fill="#FFF"/><circle cx="76" cy="42" r="2.8" fill="#1E293B"/>
+                <path d="M44 58 Q60 67 76 58" fill="none" stroke="#1B4332" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>`
+          },
+          {
+            id: 'kura-kura',
+            name: 'Kura-Kura',
+            introPhrase: 'Ini kura-kura!',
+            soundWord: 'tik-tik',
+            soundLabel: 'Tik-tik!',
+            habitat: 'Taman & Darat',
+            story: 'Kura-kura berjalan pelan sambil membawa rumah tempurung di punggungnya.',
+            synth: 'turtle',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="97" rx="35" ry="6" fill="#E6DEC8"/>
+                <rect x="38" y="76" width="10" height="14" rx="4" fill="#84A98C" stroke="#2F3E46" stroke-width="2.5"/>
+                <rect x="72" y="76" width="10" height="14" rx="4" fill="#84A98C" stroke="#2F3E46" stroke-width="2.5"/>
+                <circle cx="92" cy="68" r="10.5" fill="#84A98C" stroke="#2F3E46" stroke-width="2.6"/>
+                <circle cx="95" cy="66" r="3.2" fill="#1E293B"/>
+                <path d="M32 76 Q58 34 84 76 Z" fill="#6B9080" stroke="#2F3E46" stroke-width="2.8" stroke-linejoin="round"/>
+              </svg>`
+          },
+          {
+            id: 'kelinci',
+            name: 'Kelinci',
+            introPhrase: 'Ini kelinci!',
+            soundWord: 'cip-cip',
+            soundLabel: 'Cip-cip!',
+            habitat: 'Taman Rumput',
+            story: 'Kelinci punya telinga panjang tegak, ekor bulat kecil, dan suka melompat.',
+            synth: 'bunny',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <ellipse cx="47" cy="24" rx="6.5" ry="18" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.6"/>
+                <ellipse cx="73" cy="24" rx="6.5" ry="18" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.6"/>
+                <ellipse cx="60" cy="76" rx="23" ry="17" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="84" cy="80" r="6.5" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.4"/>
+                <ellipse cx="60" cy="50" rx="22" ry="18" fill="#FFFDF9" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="51" cy="48" r="4.3" fill="#1E293B"/><circle cx="49.7" cy="46.6" r="1.5" fill="#FFF"/>
+                <circle cx="69" cy="48" r="4.3" fill="#1E293B"/><circle cx="67.7" cy="46.6" r="1.5" fill="#FFF"/>
+                <circle cx="60" cy="55" r="3.2" fill="#F28482"/>
+              </svg>`
+          },
+          {
+            id: 'lebah',
+            name: 'Lebah',
+            introPhrase: 'Ini lebah!',
+            soundWord: 'bzz-bzz',
+            soundLabel: 'Bzz-bzz!',
+            habitat: 'Kebun Bunga',
+            story: 'Lebah rajin mengunjungi bunga-bunga dan berbunyi bzz-bzz saat terbang.',
+            synth: 'bee',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="46" cy="36" rx="14" ry="10" transform="rotate(-24 46 36)" fill="#E0F2FE" stroke="#334155" stroke-width="2.3"/>
+                <ellipse cx="74" cy="36" rx="14" ry="10" transform="rotate(24 74 36)" fill="#E0F2FE" stroke="#334155" stroke-width="2.3"/>
+                <ellipse cx="60" cy="64" rx="26" ry="21" fill="#F9C74F" stroke="#3E2723" stroke-width="2.8"/>
+                <path d="M51 45 L51 83 M60 43 L60 85 M69 45 L69 83" stroke="#3E2723" stroke-width="4.5" stroke-linecap="round"/>
+                <circle cx="48" cy="59" r="4.2" fill="#1E293B"/><circle cx="46.7" cy="57.7" r="1.5" fill="#FFF"/>
+                <circle cx="68" cy="59" r="4.2" fill="#1E293B"/><circle cx="66.7" cy="57.7" r="1.5" fill="#FFF"/>
+              </svg>`
+          }
+        ]
+      },
+      {
+        id: 'unik-nusantara-dunia',
+        shortName: '6. Hutan & Rimba',
+        title: 'Hewan Hutan & Rimba',
+        animals: [
+          {
+            id: 'harimau',
+            name: 'Harimau',
+            introPhrase: 'Ini harimau!',
+            soundWord: 'aum-aum',
+            soundLabel: 'Aum-aum!',
+            habitat: 'Hutan Nusantara',
+            story: 'Harimau punya bulu oranye dengan belang hitam yang gagah di hutan rimba.',
+            synth: 'roar',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <ellipse cx="60" cy="76" rx="25" ry="18" fill="#E77A2C" stroke="#3E2723" stroke-width="2.8"/>
+                <circle cx="38" cy="31" r="8" fill="#E77A2C" stroke="#3E2723" stroke-width="2.5"/>
+                <circle cx="82" cy="31" r="8" fill="#E77A2C" stroke="#3E2723" stroke-width="2.5"/>
+                <ellipse cx="60" cy="50" rx="25" ry="20" fill="#F28C38" stroke="#3E2723" stroke-width="2.8"/>
+                <path d="M40 46 L48 48 M40 53 L48 52 M80 46 L72 48 M80 53 L72 52 M60 30 L60 37" stroke="#3E2723" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="51" cy="48" r="4.2" fill="#1E293B"/><circle cx="49.7" cy="46.6" r="1.5" fill="#FFF"/>
+                <circle cx="69" cy="48" r="4.2" fill="#1E293B"/><circle cx="67.7" cy="46.6" r="1.5" fill="#FFF"/>
+                <ellipse cx="60" cy="58" rx="11" ry="7" fill="#FFF3E0"/>
+              </svg>`
+          },
+          {
+            id: 'komodo',
+            name: 'Komodo',
+            introPhrase: 'Ini komodo!',
+            soundWord: 'hiss-hiss',
+            soundLabel: 'Hiss-hiss!',
+            habitat: 'Pulau Nusantara',
+            story: 'Komodo adalah kadal raksasa asli Indonesia yang kuat dan pandai berjalan.',
+            synth: 'hiss',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="36" ry="6" fill="#E6DEC8"/>
+                <path d="M26 76 Q14 70 18 58" fill="none" stroke="#8C6D46" stroke-width="7" stroke-linecap="round"/>
+                <ellipse cx="56" cy="73" rx="27" ry="15" fill="#A38358" stroke="#2F2418" stroke-width="2.8"/>
+                <rect x="34" y="82" width="8" height="11" rx="3.5" fill="#8C6D46" stroke="#2F2418" stroke-width="2.4"/>
+                <rect x="68" y="82" width="8" height="11" rx="3.5" fill="#8C6D46" stroke="#2F2418" stroke-width="2.4"/>
+                <ellipse cx="83" cy="63" rx="15" ry="10" fill="#B59467" stroke="#2F2418" stroke-width="2.6"/>
+                <circle cx="87" cy="60" r="3.4" fill="#1E293B"/>
+              </svg>`
+          },
+          {
+            id: 'beruang-madu',
+            name: 'Beruang Madu',
+            introPhrase: 'Ini beruang madu!',
+            soundWord: 'grrr-hmm',
+            soundLabel: 'Grrr-hmm!',
+            habitat: 'Hutan Tropis',
+            story: 'Beruang madu punya tanda kuning hangat di dadanya dan menyukai madu manis.',
+            synth: 'bear',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <circle cx="37" cy="31" r="9" fill="#4A3525" stroke="#24170E" stroke-width="2.5"/>
+                <circle cx="83" cy="31" r="9" fill="#4A3525" stroke="#24170E" stroke-width="2.5"/>
+                <ellipse cx="60" cy="76" rx="25" ry="18.5" fill="#4A3525" stroke="#24170E" stroke-width="2.8"/>
+                <path d="M51 67 Q60 76 69 67" fill="none" stroke="#F9C74F" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="60" cy="50" rx="23" ry="19" fill="#5C4330" stroke="#24170E" stroke-width="2.8"/>
+                <ellipse cx="60" cy="57" rx="10" ry="7.5" fill="#D4A373"/>
+                <circle cx="51" cy="47" r="4" fill="#1E293B"/><circle cx="69" cy="47" r="4" fill="#1E293B"/>
+                <circle cx="60" cy="55" r="3.3" fill="#24170E"/>
+              </svg>`
+          },
+          {
+            id: 'burung-kakaktua',
+            name: 'Burung Kakaktua',
+            introPhrase: 'Ini burung kakaktua!',
+            soundWord: 'kaka-kaka',
+            soundLabel: 'Kaka-kaka!',
+            habitat: 'Hutan & Langit',
+            story: 'Burung kakaktua punya jambul kuning indah di kepala dan pandai meniru suara.',
+            synth: 'cockatoo',
+            svg: () => `
+              <svg class="animal-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <ellipse cx="60" cy="98" rx="34" ry="6" fill="#E6DEC8"/>
+                <path d="M52 28 Q56 10 68 18 Q62 24 58 30 Z" fill="#F9C74F" stroke="#334155" stroke-width="2.4"/>
+                <ellipse cx="60" cy="65" rx="22" ry="26" fill="#FFFDF9" stroke="#334155" stroke-width="2.8"/>
+                <circle cx="55" cy="44" r="15.5" fill="#FFFDF9" stroke="#334155" stroke-width="2.8"/>
+                <polygon points="40,44 29,50 40,54" fill="#475569" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="52" cy="42" r="4.2" fill="#1E293B"/><circle cx="50.7" cy="40.7" r="1.5" fill="#FFF"/>
+              </svg>`
+          }
+        ]
+      }
+    ];
+
+    const ALL_ANIMALS = FAUNA_PAGES.flatMap((page, pageIdx) =>
+      page.animals.map((animal) => ({
+        ...animal,
+        pageIndex: pageIdx,
+        pageTitle: page.title
+      }))
+    );
+
+    /* ========================================================================
+       2. APPLICATION STATE & DOM REFERENCES
+       ======================================================================== */
+    const state = {
+      mode: 'learn', // 'learn' | 'quiz'
+      pageIndex: 0,
+      searchQuery: '',
+      soundEnabled: true,
+      slowSpeech: true, // true = 0.82 (Pelan untuk Anak), false = 0.96 (Normal)
+      exploredIds: new Set(),
+      activeAnimalId: null,
+      lastSpeechJob: null,
+      autoTourTimer: null,
+      autoTourIndex: -1,
+      audioCtx: null,
+      quiz: {
+        style: 'mixed', // 'mixed' | 'sound' | 'habitat'
+        totalRounds: 8,
+        questions: [],
+        round: 0,
+        score: 0,
+        stars: 0,
+        answered: false,
+        finished: false,
+        advanceTimer: null
+      }
+    };
+
+    const el = {
+      starCountDisplay: document.getElementById('starCountDisplay'),
+      rewardPraiseBtn: document.getElementById('rewardPraiseBtn'),
+      rateToggleBtn: document.getElementById('rateToggleBtn'),
+      rateLabel: document.getElementById('rateLabel'),
+      soundToggleBtn: document.getElementById('soundToggleBtn'),
+      soundIcon: document.getElementById('soundIcon'),
+      soundLabel: document.getElementById('soundLabel'),
+      progressSummaryText: document.getElementById('progressSummaryText'),
+      voiceStatusText: document.getElementById('voiceStatusText'),
+      categoryStrip: document.getElementById('categoryStrip'),
+      searchInput: document.getElementById('searchInput'),
+      clearSearchBtn: document.getElementById('clearSearchBtn'),
+      autoTourBtn: document.getElementById('autoTourBtn'),
+      autoTourIcon: document.getElementById('autoTourIcon'),
+      autoTourLabel: document.getElementById('autoTourLabel'),
+      testSpeechBtn: document.getElementById('testSpeechBtn'),
+      repeatBannerBtn: document.getElementById('repeatBannerBtn'),
+      narrationAvatar: document.getElementById('narrationAvatar'),
+      narrationTitle: document.getElementById('narrationTitle'),
+      spokenPill: document.getElementById('spokenPill'),
+      narrationDetail: document.getElementById('narrationDetail'),
+      learnView: document.getElementById('learnView'),
+      pageTitleDisplay: document.getElementById('pageTitleDisplay'),
+      pageBadgeDisplay: document.getElementById('pageBadgeDisplay'),
+      animalsGrid: document.getElementById('animalsGrid'),
+      quizView: document.getElementById('quizView'),
+      quizRoundBadge: document.getElementById('quizRoundBadge'),
+      quizScoreBadge: document.getElementById('quizScoreBadge'),
+      quizScoreDisplay: document.getElementById('quizScoreDisplay'),
+      listenAgainQuizBtn: document.getElementById('listenAgainQuizBtn'),
+      quizPromptHeading: document.getElementById('quizPromptHeading'),
+      quizFeedbackText: document.getElementById('quizFeedbackText'),
+      quizChoicesGrid: document.getElementById('quizChoicesGrid'),
+      quizSummaryBox: document.getElementById('quizSummaryBox'),
+      quizSummaryScore: document.getElementById('quizSummaryScore'),
+      quizSummaryNote: document.getElementById('quizSummaryNote'),
+      playQuizAgainBtn: document.getElementById('playQuizAgainBtn'),
+      returnToBookBtn: document.getElementById('returnToBookBtn'),
+      prevPageBtn: document.getElementById('prevPageBtn'),
+      nextPageBtn: document.getElementById('nextPageBtn'),
+      pageDots: document.getElementById('pageDots'),
+      toggleModeBtn: document.getElementById('toggleModeBtn'),
+      toggleModeIcon: document.getElementById('toggleModeIcon'),
+      toggleModeLabel: document.getElementById('toggleModeLabel')
+    };
+
+    /* ========================================================================
+       3. RELIABLE AUDIO MANAGER (Web Audio API + Indonesian SpeechSynthesis)
+       ======================================================================== */
+    let speechQueueTimer = null;
+    let cachedVoices = [];
+    let speechUnlocked = false;
+
+    function refreshAvailableVoices() {
+      if (!('speechSynthesis' in window)) return [];
+      try {
+        const list = window.speechSynthesis.getVoices();
+        if (list && list.length > 0) {
+          cachedVoices = list;
+        }
+        return cachedVoices;
+      } catch (_err) {
+        return cachedVoices;
+      }
+    }
+
+    function unlockSpeechEngine() {
+      if (speechUnlocked || !('speechSynthesis' in window)) return;
+      try {
+        const primer = new SpeechSynthesisUtterance(' ');
+        primer.volume = 0;
+        primer.rate = 1;
+        window.speechSynthesis.speak(primer);
+        speechUnlocked = true;
+      } catch (_err) {
+        // Safe ignore
+      }
+    }
+
+    function pickBestIndonesianOrFallbackVoice() {
+      const voices = refreshAvailableVoices();
+      if (!voices.length) return null;
+      return (
+        voices.find((v) => v.lang && v.lang.toLowerCase() === 'id-id') ||
+        voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('id')) ||
+        voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('ms')) ||
+        voices.find((v) => v.default) ||
+        voices[0]
+      );
+    }
+
+    function unlockAudioContext() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return null;
+        if (!state.audioCtx) {
+          state.audioCtx = new AudioContextClass();
+        }
+        if (state.audioCtx.state === 'suspended') {
+          state.audioCtx.resume();
+        }
+        return state.audioCtx;
+      } catch (_err) {
+        return null;
+      }
+    }
+
+    function cancelAllAudio(stopAutoTour = false) {
+      if (stopAutoTour) {
+        stopAutoPlayTour();
+      }
+      if (speechQueueTimer) {
+        clearTimeout(speechQueueTimer);
+        speechQueueTimer = null;
+      }
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+      } catch (_err) {
+        // Safe ignore if speechSynthesis is restricted
+      }
+      el.narrationAvatar.classList.remove('speaking');
+    }
+
+    function playAnimalSynth(profile) {
+      if (!state.soundEnabled) return;
+      const ctx = unlockAudioContext();
+      if (!ctx) return;
+
+      const base = ctx.currentTime;
+      const tone = (fStart, fEnd, delay, dur, type = 'sine', vol = 0.14) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(fStart, base + delay);
+        if (fEnd !== null) {
+          osc.frequency.exponentialRampToValueAtTime(Math.max(45, fEnd), base + delay + dur);
+        }
+        gain.gain.setValueAtTime(0.001, base + delay);
+        gain.gain.linearRampToValueAtTime(vol, base + delay + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.001, base + delay + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(base + delay);
+        osc.stop(base + delay + dur + 0.02);
+      };
+
+      switch (profile) {
+        case 'meow':
+          tone(520, 760, 0, 0.2, 'triangle', 0.14);
+          tone(760, 460, 0.2, 0.25, 'triangle', 0.12);
+          break;
+        case 'bark':
+        case 'goat':
+          tone(300, 200, 0, 0.11, 'sawtooth', 0.09);
+          tone(330, 210, 0.14, 0.12, 'sawtooth', 0.09);
+          break;
+        case 'moo':
+        case 'whale':
+          tone(165, 138, 0, 0.48, 'sawtooth', 0.08);
+          tone(165, 145, 0, 0.48, 'sine', 0.12);
+          break;
+        case 'trumpet':
+          tone(250, 540, 0, 0.23, 'sawtooth', 0.08);
+          tone(540, 620, 0.23, 0.18, 'triangle', 0.12);
+          break;
+        case 'roar':
+        case 'bear':
+          tone(195, 110, 0, 0.38, 'sawtooth', 0.09);
+          tone(160, 100, 0.07, 0.34, 'square', 0.045);
+          break;
+        case 'owl':
+          tone(410, 350, 0, 0.22, 'sine', 0.13);
+          tone(410, 315, 0.27, 0.25, 'sine', 0.13);
+          break;
+        case 'dolphin':
+          tone(800, 1260, 0, 0.12, 'sine', 0.12);
+          tone(960, 1450, 0.14, 0.13, 'sine', 0.12);
+          break;
+        case 'bubble':
+          tone(260, 560, 0, 0.12, 'sine', 0.14);
+          tone(340, 700, 0.14, 0.13, 'sine', 0.14);
+          break;
+        case 'ribbit':
+          tone(190, 370, 0, 0.13, 'triangle', 0.14);
+          tone(220, 430, 0.15, 0.14, 'triangle', 0.14);
+          break;
+        case 'correct':
+          tone(523.25, 523.25, 0, 0.11, 'triangle', 0.14);
+          tone(659.25, 659.25, 0.11, 0.11, 'triangle', 0.14);
+          tone(783.99, 1046.5, 0.22, 0.22, 'triangle', 0.16);
+          break;
+        case 'wrong':
+          tone(392, 349.23, 0, 0.14, 'sine', 0.11);
+          tone(349.23, 329.63, 0.14, 0.16, 'sine', 0.1);
+          break;
+        case 'finish':
+          tone(523.25, 523.25, 0, 0.12, 'triangle', 0.15);
+          tone(659.25, 659.25, 0.12, 0.12, 'triangle', 0.15);
+          tone(783.99, 783.99, 0.24, 0.12, 'triangle', 0.15);
+          tone(1046.5, 1318.5, 0.36, 0.28, 'triangle', 0.18);
+          break;
+        default:
+          tone(440, 620, 0, 0.13, 'triangle', 0.12);
+          tone(620, 740, 0.13, 0.15, 'triangle', 0.11);
+          break;
+      }
+    }
+
+    function speakLine(text, { pitch = 1.12, onEnd = null } = {}) {
+      if (!state.soundEnabled) {
+        if (typeof onEnd === 'function') {
+          speechQueueTimer = setTimeout(onEnd, 350);
+        }
+        return;
+      }
+
+      if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+        el.narrationAvatar.classList.add('speaking');
+        speechQueueTimer = setTimeout(() => {
+          el.narrationAvatar.classList.remove('speaking');
+          if (typeof onEnd === 'function') onEnd();
+        }, 700);
+        return;
+      }
+
+      try {
+        window.speechSynthesis.cancel();
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
+
+        // Jeda 60ms mencegah bug Chrome Android yang membatalkan ucapan baru setelah cancel()
+        setTimeout(() => {
+          try {
+            const utterance = new SpeechSynthesisUtterance(text);
+            const chosenVoice = pickBestIndonesianOrFallbackVoice();
+            if (chosenVoice) {
+              utterance.voice = chosenVoice;
+              utterance.lang = chosenVoice.lang || 'id-ID';
+            } else {
+              utterance.lang = 'id-ID';
+            }
+            utterance.rate = state.slowSpeech ? 0.82 : 0.96;
+            utterance.pitch = pitch;
+            utterance.volume = 1;
+
+            let finished = false;
+            let safetyWatchdog = null;
+            const handleDone = () => {
+              if (finished) return;
+              finished = true;
+              if (safetyWatchdog) {
+                clearTimeout(safetyWatchdog);
+                safetyWatchdog = null;
+              }
+              el.narrationAvatar.classList.remove('speaking');
+              if (typeof onEnd === 'function') onEnd();
+            };
+
+            const estimatedMs = Math.min(6500, Math.max(1500, text.length * 88));
+            safetyWatchdog = setTimeout(handleDone, estimatedMs);
+
+            utterance.onstart = () => {
+              el.narrationAvatar.classList.add('speaking');
+            };
+            utterance.onend = handleDone;
+            utterance.onerror = handleDone;
+
+            el.narrationAvatar.classList.add('speaking');
+            window.speechSynthesis.speak(utterance);
+          } catch (_innerErr) {
+            el.narrationAvatar.classList.remove('speaking');
+            if (typeof onEnd === 'function') onEnd();
+          }
+        }, 60);
+      } catch (_err) {
+        el.narrationAvatar.classList.remove('speaking');
+        if (typeof onEnd === 'function') onEnd();
+      }
+    }
+
+    const REWARD_PHRASE = 'Maasyaallaah tabarakallaahh Sholih Sholihah';
+    const REWARD_SPOKEN_TEXT = 'Maasyaallaah, tabarakallaahh, Sholih, Sholihah!';
+
+    function updateNarrationBanner({ title, pillText = null, detail = '' }) {
+      el.narrationTitle.textContent = title;
+      if (pillText) {
+        el.spokenPill.textContent = pillText;
+        el.spokenPill.classList.remove('hidden');
+      } else {
+        el.spokenPill.textContent = '';
+        el.spokenPill.classList.add('hidden');
+      }
+      if (detail) {
+        el.narrationDetail.innerHTML = detail;
+      }
+    }
+
+    function markAnimalExplored(animalId) {
+      state.activeAnimalId = animalId;
+      state.exploredIds.add(animalId);
+      el.progressSummaryText.textContent = `${state.exploredIds.size} dari ${ALL_ANIMALS.length} hewan sudah diperkenalkan`;
+    }
+
+    function triggerPraiseReward(reasonText = 'Apresiasi istimewa untuk anak hebat!') {
+      unlockAudioContext();
+      cancelAllAudio(false);
+
+      state.quiz.stars += 1;
+      el.starCountDisplay.textContent = String(state.quiz.stars);
+      state.lastSpeechJob = { kind: 'praise', reasonText };
+      el.repeatBannerBtn.disabled = false;
+
+      el.narrationAvatar.textContent = '🌟';
+      updateNarrationBanner({
+        title: REWARD_PHRASE,
+        pillText: '💖 +1 Bintang Apresiasi',
+        detail: `<strong>${REWARD_PHRASE}</strong> — ${reasonText}`
+      });
+
+      playAnimalSynth('correct');
+      speechQueueTimer = setTimeout(() => {
+        speakLine(REWARD_SPOKEN_TEXT, { pitch: 1.18 });
+      }, 220);
+    }
+
+    /* ========================================================================
+       4. ANIMAL SPEECH & SOUND ENGINE ("Ini [Nama Hewan]!" + Bunyi Hewan)
+       ======================================================================== */
+    function getCombinedIntroPhrase(animal) {
+      return `${animal.introPhrase} Bunyinya begini: ${animal.soundWord}!`;
+    }
+
+    /**
+     * actionType:
+     * - 'combo'  : speaks "Ini [Nama Hewan]!" first, then speaks & plays animal sound, followed by short story
+     * - 'intro'  : speaks explicit name introduction "Ini [Nama Hewan]!"
+     * - 'sound'  : speaks "Bunyinya begini: [soundWord]!" and plays animal sound
+     * - 'story'  : speaks "Ini [Nama Hewan]. [story]"
+     */
+    function triggerAnimalVoice(animal, actionType = 'combo', options = {}) {
+      const { fromAutoTour = false, onComplete = null } = options;
+      unlockAudioContext();
+      cancelAllAudio(!fromAutoTour);
+
+      markAnimalExplored(animal.id);
+      el.narrationAvatar.textContent = '🐾';
+      state.lastSpeechJob = { kind: 'animal', animal, actionType };
+      el.repeatBannerBtn.disabled = false;
+
+      const cardEl = document.querySelector(`[data-animal-card="${animal.id}"]`);
+      if (cardEl) {
+        document.querySelectorAll('.animal-card.active-card').forEach((c) => c.classList.remove('active-card'));
+        cardEl.classList.add('active-card');
+        cardEl.classList.remove('anim-hop');
+        void cardEl.offsetWidth;
+        cardEl.classList.add('anim-hop');
+      }
+
+      if (actionType === 'intro') {
+        updateNarrationBanner({
+          title: animal.introPhrase,
+          pillText: `🗣️ "${animal.introPhrase}"`,
+          detail: `Mengenal nama hewan: <strong>${animal.introPhrase}</strong>`
+        });
+
+        speakLine(animal.introPhrase, {
+          pitch: 1.16,
+          onEnd: () => {
+            if (typeof onComplete === 'function') {
+              speechQueueTimer = setTimeout(onComplete, 450);
+            }
+          }
+        });
+        return;
+      }
+
+      if (actionType === 'sound') {
+        const spokenSoundPhrase = `Bunyi ${animal.name}: ${animal.soundWord}!`;
+        updateNarrationBanner({
+          title: `${animal.name} — ${spokenSoundPhrase}`,
+          pillText: `🎵 "${animal.soundLabel}"`,
+          detail: `Bunyi tiruan ${animal.name} adalah <strong>${animal.soundLabel}</strong>`
+        });
+
+        speakLine(`Bunyinya begini: ${animal.soundWord}!`, {
+          pitch: 1.15,
+          onEnd: () => {
+            playAnimalSynth(animal.synth);
+            if (typeof onComplete === 'function') {
+              speechQueueTimer = setTimeout(onComplete, 550);
+            }
+          }
+        });
+        return;
+      }
+
+      if (actionType === 'story') {
+        updateNarrationBanner({
+          title: `${animal.introPhrase} (${animal.habitat})`,
+          pillText: `📖 "${animal.introPhrase}"`,
+          detail: animal.story
+        });
+
+        speakLine(`${animal.introPhrase} ${animal.story}`, {
+          pitch: 1.12,
+          onEnd: () => {
+            if (typeof onComplete === 'function') {
+              speechQueueTimer = setTimeout(onComplete, 550);
+            }
+          }
+        });
+        return;
+      }
+
+      // Default 'combo': First "Ini [Nama Hewan]!", then sound imitation + animal synth audio, then short story
+      const comboText = getCombinedIntroPhrase(animal);
+      updateNarrationBanner({
+        title: comboText,
+        pillText: `🗣️ "${animal.introPhrase}" + 🎵 ${animal.soundLabel}`,
+        detail: animal.story
+      });
+
+      speakLine(animal.introPhrase, {
+        pitch: 1.16,
+        onEnd: () => {
+          speechQueueTimer = setTimeout(() => {
+            speakLine(`Bunyinya begini: ${animal.soundWord}!`, {
+              pitch: 1.14,
+              onEnd: () => {
+                playAnimalSynth(animal.synth);
+                speechQueueTimer = setTimeout(() => {
+                  speakLine(animal.story, {
+                    pitch: 1.1,
+                    onEnd: () => {
+                      if (typeof onComplete === 'function') {
+                        speechQueueTimer = setTimeout(onComplete, 650);
+                      }
+                    }
+                  });
+                }, 480);
+              }
+            });
+          }, 260);
+        }
+      });
+    }
+
+    /* ========================================================================
+       5. AUTO-PLAY PAGE TOUR ("Putar Halaman Ini")
+       ======================================================================== */
+    function stopAutoPlayTour() {
+      if (state.autoTourTimer) {
+        clearTimeout(state.autoTourTimer);
+        state.autoTourTimer = null;
+      }
+      state.autoTourIndex = -1;
+      el.autoTourIcon.textContent = '▶️';
+      el.autoTourLabel.textContent = 'Putar Halaman Ini';
+    }
+
+    function runAutoTourStep(list, idx) {
+      if (idx >= list.length || state.mode !== 'learn') {
+        stopAutoPlayTour();
+        if (idx >= list.length && state.mode === 'learn' && list.length > 0) {
+          triggerPraiseReward('Selesai mendengarkan seluruh hewan di halaman ini!');
+        }
+        return;
+      }
+      state.autoTourIndex = idx;
+      const currentAnimal = list[idx];
+      triggerAnimalVoice(currentAnimal, 'combo', {
+        fromAutoTour: true,
+        onComplete: () => {
+          if (state.autoTourIndex === idx && state.mode === 'learn') {
+            runAutoTourStep(list, idx + 1);
+          }
+        }
+      });
+    }
+
+    function toggleAutoPlayTour() {
+      if (state.autoTourIndex >= 0) {
+        cancelAllAudio(true);
+        updateNarrationBanner({
+          title: 'Pemutaran Halaman Dihentikan',
+          pillText: null,
+          detail: 'Kamu bisa menyentuh hewan mana pun sesukamu.'
+        });
+        return;
+      }
+
+      const animalsToPlay = getDisplayedAnimals();
+      if (!animalsToPlay.length) return;
+
+      if (!state.soundEnabled) {
+        toggleSound();
+      }
+
+      el.autoTourIcon.textContent = '⏹️';
+      el.autoTourLabel.textContent = 'Hentikan Putar';
+      runAutoTourStep(animalsToPlay, 0);
+    }
+
+    /* ========================================================================
+       6. RENDERING LEARNING BOOK VIEW
+       ======================================================================== */
+    function getDisplayedAnimals() {
+      const q = state.searchQuery.trim().toLowerCase();
+      if (q) {
+        return ALL_ANIMALS.filter(
+          (a) =>
+            a.name.toLowerCase().includes(q) ||
+            a.habitat.toLowerCase().includes(q) ||
+            a.soundWord.toLowerCase().includes(q)
+        );
+      }
+      return FAUNA_PAGES[state.pageIndex].animals;
+    }
+
+    function renderCategoryStrip() {
+      el.categoryStrip.innerHTML = '';
+      FAUNA_PAGES.forEach((page, idx) => {
+        const isActive = state.mode === 'learn' && !state.searchQuery.trim() && state.pageIndex === idx;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', String(isActive));
+        btn.className = `cat-pill${isActive ? ' active' : ''}`;
+        btn.textContent = page.shortName;
+        btn.addEventListener('click', () => {
+          state.searchQuery = '';
+          el.searchInput.value = '';
+          el.clearSearchBtn.classList.remove('visible');
+          if (state.mode !== 'learn') {
+            switchMode('learn');
+          }
+          goToPage(idx);
+        });
+        el.categoryStrip.appendChild(btn);
+      });
+    }
+
+    function renderAnimalsGrid() {
+      const list = getDisplayedAnimals();
+      const q = state.searchQuery.trim();
+
+      if (q) {
+        el.pageTitleDisplay.textContent = `Hasil Pencarian: "${q}"`;
+        el.pageBadgeDisplay.textContent = `${list.length} Hewan Ditemukan`;
+      } else {
+        const page = FAUNA_PAGES[state.pageIndex];
+        el.pageTitleDisplay.textContent = page.title;
+        el.pageBadgeDisplay.textContent = `Halaman ${state.pageIndex + 1} dari ${FAUNA_PAGES.length}`;
+      }
+
+      el.animalsGrid.innerHTML = '';
+
+      if (!list.length) {
+        el.animalsGrid.innerHTML = `
+          <div class="animal-card" style="grid-column:1/-1;text-align:center;">
+            <p style="margin:0;font-weight:800;">Belum ada hewan yang cocok dengan "${q}".</p>
+            <p style="margin:6px 0 0;font-size:0.85rem;color:#526071;">Coba cari kata seperti <strong>gajah</strong>, <strong>kucing</strong>, <strong>burung</strong>, atau <strong>penyu</strong>.</p>
+          </div>`;
+        return;
+      }
+
+      list.forEach((animal) => {
+        const card = document.createElement('article');
+        card.className = `animal-card${state.activeAnimalId === animal.id ? ' active-card' : ''}`;
+        card.setAttribute('data-animal-card', animal.id);
+
+        card.innerHTML = `
+          <div>
+            <div class="card-top-badges">
+              <span class="habitat-chip">📍 ${animal.habitat}</span>
+              <span class="sound-chip">🎵 ${animal.soundLabel}</span>
+            </div>
+
+            <button
+              type="button"
+              class="card-hero-btn"
+              style="margin-top:10px;"
+              aria-label="${getCombinedIntroPhrase(animal)} Sentuh untuk mendengar nama dan bunyinya"
+            >
+              ${animal.svg()}
+              <h3 class="animal-name font-serif-editorial">${animal.name}</h3>
+              <span class="tap-hint">🔊 Sentuh: "${getCombinedIntroPhrase(animal)}"</span>
+            </button>
+
+            <div class="animal-fact-box" style="margin-top:10px;">
+              ${animal.story}
+            </div>
+          </div>
+
+          <div class="card-voice-actions">
+            <button type="button" class="btn btn-sage btn-ini-hewan" data-voice="combo">
+              <span>🗣️</span>
+              <span>"${animal.introPhrase}", Bunyinya Begini!</span>
+            </button>
+            <button type="button" class="btn btn-soft btn-sub-voice" data-voice="intro">
+              <span>🏷️</span>
+              <span>${animal.introPhrase}</span>
+            </button>
+            <button type="button" class="btn btn-amber-soft btn-sub-voice" data-voice="sound">
+              <span>🎵</span>
+              <span>Bunyinya</span>
+            </button>
+            <button type="button" class="btn btn-soft btn-sub-voice" data-voice="story" style="grid-column:1 / -1;">
+              <span>📖</span>
+              <span>Cerita Singkat</span>
+            </button>
+          </div>
+        `;
+
+        card.querySelector('.card-hero-btn').addEventListener('click', () => {
+          triggerAnimalVoice(animal, 'combo');
+        });
+
+        card.querySelector('[data-voice="combo"]').addEventListener('click', () => {
+          triggerAnimalVoice(animal, 'combo');
+        });
+
+        card.querySelector('[data-voice="intro"]').addEventListener('click', () => {
+          triggerAnimalVoice(animal, 'intro');
+        });
+
+        card.querySelector('[data-voice="sound"]').addEventListener('click', () => {
+          triggerAnimalVoice(animal, 'sound');
+        });
+
+        card.querySelector('[data-voice="story"]').addEventListener('click', () => {
+          triggerAnimalVoice(animal, 'story');
+        });
+
+        el.animalsGrid.appendChild(card);
+      });
+    }
+
+    function renderPageDotsAndNav() {
+      const isLearn = state.mode === 'learn' && !state.searchQuery.trim();
+      el.prevPageBtn.disabled = !isLearn || state.pageIndex === 0;
+      el.nextPageBtn.disabled = !isLearn || state.pageIndex === FAUNA_PAGES.length - 1;
+
+      el.pageDots.innerHTML = '';
+      FAUNA_PAGES.forEach((p, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = `page-dot${state.mode === 'learn' && idx === state.pageIndex ? ' active' : ''}`;
+        dot.setAttribute('aria-label', `Ke Halaman ${idx + 1}: ${p.title}`);
+        dot.addEventListener('click', () => {
+          state.searchQuery = '';
+          el.searchInput.value = '';
+          el.clearSearchBtn.classList.remove('visible');
+          if (state.mode !== 'learn') switchMode('learn');
+          goToPage(idx);
+        });
+        el.pageDots.appendChild(dot);
+      });
+
+      if (state.mode === 'learn') {
+        el.toggleModeIcon.textContent = '🎯';
+        el.toggleModeLabel.textContent = 'Buka Kuis Suara & Tebak Hewan';
+      } else {
+        el.toggleModeIcon.textContent = '📖';
+        el.toggleModeLabel.textContent = 'Kembali ke Buku Aktivitas';
+      }
+    }
+
+    function goToPage(idx) {
+      if (idx < 0 || idx >= FAUNA_PAGES.length) return;
+      cancelAllAudio(true);
+      state.pageIndex = idx;
+      renderCategoryStrip();
+      renderAnimalsGrid();
+      renderPageDotsAndNav();
+
+      const page = FAUNA_PAGES[idx];
+      updateNarrationBanner({
+        title: `Halaman ${idx + 1}: ${page.title}`,
+        pillText: null,
+        detail: 'Pilih salah satu hewan untuk mendengar "Ini [Nama Hewan]!" dan bunyinya.'
+      });
+    }
+
+    /* ========================================================================
+       7. ENRICHED VOICE-GUIDED QUIZ MODE (8 Rounds, 3 Choices, 3 Styles)
+       ======================================================================== */
+    function shuffleArray(items) {
+      const arr = [...items];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function buildQuizQuestions(styleMode) {
+      const chosenTargets = shuffleArray(ALL_ANIMALS).slice(0, state.quiz.totalRounds);
+
+      return chosenTargets.map((target, index) => {
+        let qType = styleMode;
+        if (styleMode === 'mixed') {
+          const cycle = ['name-sound', 'sound', 'habitat'];
+          qType = cycle[index % cycle.length];
+        }
+
+        const distractors = shuffleArray(ALL_ANIMALS.filter((a) => a.id !== target.id)).slice(0, 2);
+        const choices = shuffleArray([target, ...distractors]);
+
+        if (qType === 'sound') {
+          return {
+            target,
+            choices,
+            playSoundCue: true,
+            promptDisplay: `Bunyinya ${target.soundLabel} Ini hewan apa ya? (${target.habitat})`,
+            promptSpeech: `Bunyinya ${target.soundWord}! Ini hewan apa ya? Coba pilih gambarnya!`
+          };
+        }
+
+        if (qType === 'habitat') {
+          return {
+            target,
+            choices,
+            playSoundCue: true,
+            promptDisplay: `Hewan yang tinggal di ${target.habitat} dan bunyinya ${target.soundLabel} — yang mana ya?`,
+            promptSpeech: `Hewan yang tinggal di ${target.habitat} dan bunyinya ${target.soundWord}! Yang mana ya?`
+          };
+        }
+
+        return {
+          target,
+          choices,
+          playSoundCue: true,
+          promptDisplay: `Dengarkan baik-baik! Bunyinya ${target.soundLabel} Hewan manakah ini?`,
+          promptSpeech: `Dengarkan baik-baik! Bunyinya ${target.soundWord}! Hewan manakah ini?`
+        };
+      });
+    }
+
+    function startQuizSession(autoSpeak = true) {
+      if (state.quiz.advanceTimer) {
+        clearTimeout(state.quiz.advanceTimer);
+        state.quiz.advanceTimer = null;
+      }
+      cancelAllAudio(true);
+
+      state.quiz.questions = buildQuizQuestions(state.quiz.style);
+      state.quiz.round = 0;
+      state.quiz.score = 0;
+      state.quiz.answered = false;
+      state.quiz.finished = false;
+
+      el.quizSummaryBox.classList.add('hidden');
+      el.quizChoicesGrid.classList.remove('hidden');
+      el.listenAgainQuizBtn.disabled = false;
+
+      renderQuizRound(autoSpeak);
+    }
+
+    function speakCurrentQuizRound() {
+      if (state.quiz.finished) return;
+      const q = state.quiz.questions[state.quiz.round];
+      if (!q) return;
+
+      cancelAllAudio(false);
+      state.lastSpeechJob = { kind: 'quiz', question: q };
+      el.repeatBannerBtn.disabled = false;
+
+      updateNarrationBanner({
+        title: `Pertanyaan Ronde ${state.quiz.round + 1}`,
+        pillText: '🎧 Mendengarkan Soal',
+        detail: q.promptDisplay
+      });
+
+      speakLine(q.promptSpeech, {
+        pitch: 1.14,
+        onEnd: () => {
+          if (q.playSoundCue) {
+            playAnimalSynth(q.target.synth);
+          }
+        }
+      });
+    }
+
+    function renderQuizRound(autoSpeak = true) {
+      const q = state.quiz.questions[state.quiz.round];
+      if (!q) return;
+
+      state.quiz.answered = false;
+      el.quizRoundBadge.textContent = `Ronde ${state.quiz.round + 1} / ${state.quiz.totalRounds}`;
+      el.quizScoreDisplay.textContent = String(state.quiz.score);
+      el.quizPromptHeading.textContent = q.promptDisplay;
+      el.quizFeedbackText.style.color = 'var(--sage-dark)';
+      el.quizFeedbackText.textContent = 'Sentuh salah satu dari 3 gambar hewan di bawah ini ya!';
+
+      el.quizChoicesGrid.innerHTML = '';
+
+      q.choices.forEach((choice) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'quiz-choice-btn';
+        btn.setAttribute('aria-label', `Pilih ${choice.name}`);
+        btn.innerHTML = `
+          ${choice.svg()}
+          <span style="font-size:1.12rem;font-weight:800;color:var(--ink-navy);">${choice.name}</span>
+          <span style="font-size:0.74rem;font-weight:700;color:#526071;">${choice.habitat}</span>
+        `;
+
+        btn.addEventListener('click', () => handleQuizAnswer(choice, btn, q));
+        el.quizChoicesGrid.appendChild(btn);
+      });
+
+      if (autoSpeak) {
+        speakCurrentQuizRound();
+      }
+    }
+
+    function handleQuizAnswer(selected, btnEl, q) {
+      if (state.quiz.finished || state.quiz.answered) return;
+      unlockAudioContext();
+      cancelAllAudio(false);
+
+      markAnimalExplored(selected.id);
+
+      if (selected.id === q.target.id) {
+        state.quiz.answered = true;
+        state.quiz.score += 1;
+        state.quiz.stars += 1;
+        el.quizScoreDisplay.textContent = String(state.quiz.score);
+        el.starCountDisplay.textContent = String(state.quiz.stars);
+
+        btnEl.classList.add('choice-correct', 'anim-hop');
+        const successMsg = `${REWARD_PHRASE}! ${getCombinedIntroPhrase(q.target)}`;
+        el.quizFeedbackText.style.color = '#15803D';
+        el.quizFeedbackText.textContent = `🌟 ${successMsg}`;
+
+        el.narrationAvatar.textContent = '🌟';
+        updateNarrationBanner({
+          title: REWARD_PHRASE,
+          pillText: `🌟 +1 Bintang • ${q.target.introPhrase}`,
+          detail: `${getCombinedIntroPhrase(q.target)} ${q.target.story}`
+        });
+
+        playAnimalSynth('correct');
+        speechQueueTimer = setTimeout(() => {
+          speakLine(`${REWARD_SPOKEN_TEXT} ${getCombinedIntroPhrase(q.target)}`, {
+            pitch: 1.17,
+            onEnd: () => {
+              playAnimalSynth(q.target.synth);
+              state.quiz.advanceTimer = setTimeout(() => {
+                if (state.quiz.round + 1 < state.quiz.totalRounds) {
+                  state.quiz.round += 1;
+                  renderQuizRound(true);
+                } else {
+                  finishQuizSession();
+                }
+              }, 1600);
+            }
+          });
+        }, 260);
+      } else {
+        btnEl.classList.add('choice-wrong', 'anim-shake');
+        const retryMsg = `Wah, hampir tepat! Itu ${selected.name}. Coba dengarkan lagi ya!`;
+        el.quizFeedbackText.style.color = 'var(--terracotta-dark)';
+        el.quizFeedbackText.textContent = `💛 ${retryMsg}`;
+
+        updateNarrationBanner({
+          title: 'Ayo Coba Lagi!',
+          pillText: `Itu ${selected.name}`,
+          detail: q.promptDisplay
+        });
+
+        playAnimalSynth('wrong');
+        speechQueueTimer = setTimeout(() => {
+          speakLine(`${retryMsg} ${q.promptSpeech}`, { pitch: 1.12 });
+        }, 240);
+      }
+    }
+
+    function finishQuizSession() {
+      state.quiz.finished = true;
+      el.listenAgainQuizBtn.disabled = true;
+      el.quizChoicesGrid.classList.add('hidden');
+      el.quizSummaryBox.classList.remove('hidden');
+
+      el.quizSummaryScore.textContent = `${REWARD_PHRASE}! Kamu mendapatkan ${state.quiz.score} Bintang dari ${state.quiz.totalRounds} Ronde!`;
+      el.quizSummaryNote.textContent =
+        'Terus semangat belajar mengenal nama dan suara fauna bersama Buku Aktivitas Fauna Cilik karya Nadira Salsabila, S.Pd.';
+
+      el.narrationAvatar.textContent = '🏆';
+      updateNarrationBanner({
+        title: REWARD_PHRASE,
+        pillText: `🏆 ${state.quiz.score}/${state.quiz.totalRounds} Bintang`,
+        detail: 'Tekan "Main Lagi" untuk bermain lagi atau "Kembali ke Buku" untuk menjelajah hewan.'
+      });
+
+      playAnimalSynth('finish');
+      speechQueueTimer = setTimeout(() => {
+        speakLine(
+          `${REWARD_SPOKEN_TEXT} Hebat sekali, kamu meraih ${state.quiz.score} bintang dari ${state.quiz.totalRounds} ronde. Mau main lagi?`,
+          { pitch: 1.17 }
+        );
+      }, 320);
+    }
+
+    /* ========================================================================
+       8. MODE SWITCHING, SOUND & SPEED CONTROLS, EVENT BINDINGS
+       ======================================================================== */
+    function switchMode(targetMode) {
+      if (state.quiz.advanceTimer) {
+        clearTimeout(state.quiz.advanceTimer);
+        state.quiz.advanceTimer = null;
+      }
+      cancelAllAudio(true);
+
+      state.mode = targetMode;
+      if (targetMode === 'quiz') {
+        el.learnView.classList.add('hidden');
+        el.quizView.classList.remove('hidden');
+        startQuizSession(true);
+      } else {
+        state.quiz.finished = false;
+        el.quizView.classList.add('hidden');
+        el.learnView.classList.remove('hidden');
+        renderAnimalsGrid();
+        updateNarrationBanner({
+          title: 'Kembali ke Buku Aktivitas Fauna Cilik',
+          pillText: null,
+          detail: 'Sentuh hewan mana pun untuk mendengar "Ini [Nama Hewan]!" dan bunyinya.'
+        });
+      }
+
+      renderCategoryStrip();
+      renderPageDotsAndNav();
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      if (state.soundEnabled) {
+        el.soundIcon.textContent = '🔊';
+        el.soundLabel.textContent = 'Suara ON';
+        el.soundToggleBtn.setAttribute('aria-pressed', 'true');
+        el.soundToggleBtn.className = 'btn btn-sage';
+        unlockAudioContext();
+        playAnimalSynth('default');
+      } else {
+        cancelAllAudio(true);
+        el.soundIcon.textContent = '🔇';
+        el.soundLabel.textContent = 'Suara OFF';
+        el.soundToggleBtn.setAttribute('aria-pressed', 'false');
+        el.soundToggleBtn.className = 'btn btn-soft';
+      }
+    }
+
+    function toggleSpeechRate() {
+      state.slowSpeech = !state.slowSpeech;
+      el.rateLabel.textContent = state.slowSpeech ? 'Suara: Pelan' : 'Suara: Normal';
+      if (state.soundEnabled) {
+        speakLine(state.slowSpeech ? 'Suara pelan untuk anak.' : 'Suara normal.');
+      }
+    }
+
+    el.soundToggleBtn.addEventListener('click', toggleSound);
+    el.rateToggleBtn.addEventListener('click', toggleSpeechRate);
+    el.autoTourBtn.addEventListener('click', toggleAutoPlayTour);
+    el.testSpeechBtn.addEventListener('click', () => {
+      unlockAudioContext();
+      cancelAllAudio(true);
+      if (!state.soundEnabled) {
+        toggleSound();
+      }
+      refreshAvailableVoices();
+      const hasAnyVoice = cachedVoices.length > 0;
+      updateNarrationBanner({
+        title: 'Tes Suara Bicara Anak',
+        pillText: hasAnyVoice ? '🔊 Mesin Suara Aktif' : 'ℹ️ Cek Pengaturan Suara HP',
+        detail: hasAnyVoice
+          ? 'Mengucapkan: <strong>"Halo Sholih Sholihah! Ini gajah!"</strong>'
+          : 'Jika suara bicara belum terdengar di file lokal HP, buka file lewat <strong>Google Chrome</strong> atau unggah ke link web (Netlify/GitHub Pages).'
+      });
+      speakLine('Halo Sholih Sholihah! Ini gajah!', {
+        pitch: 1.16,
+        onEnd: () => playAnimalSynth('trumpet')
+      });
+    });
+    el.rewardPraiseBtn.addEventListener('click', () => {
+      triggerPraiseReward('Terus semangat belajar mengenal fauna ya!');
+    });
+
+    el.repeatBannerBtn.addEventListener('click', () => {
+      if (!state.lastSpeechJob) return;
+      if (state.lastSpeechJob.kind === 'animal') {
+        triggerAnimalVoice(state.lastSpeechJob.animal, state.lastSpeechJob.actionType);
+      } else if (state.lastSpeechJob.kind === 'praise') {
+        triggerPraiseReward(state.lastSpeechJob.reasonText);
+      } else if (state.lastSpeechJob.kind === 'quiz' && state.mode === 'quiz' && !state.quiz.finished) {
+        speakCurrentQuizRound();
+      }
+    });
+
+    el.searchInput.addEventListener('input', (e) => {
+      cancelAllAudio(true);
+      state.searchQuery = e.target.value;
+      el.clearSearchBtn.classList.toggle('visible', state.searchQuery.trim().length > 0);
+      if (state.mode !== 'learn') {
+        switchMode('learn');
+        return;
+      }
+      renderCategoryStrip();
+      renderAnimalsGrid();
+      renderPageDotsAndNav();
+    });
+
+    el.clearSearchBtn.addEventListener('click', () => {
+      state.searchQuery = '';
+      el.searchInput.value = '';
+      el.clearSearchBtn.classList.remove('visible');
+      renderCategoryStrip();
+      renderAnimalsGrid();
+      renderPageDotsAndNav();
+    });
+
+    el.prevPageBtn.addEventListener('click', () => goToPage(state.pageIndex - 1));
+    el.nextPageBtn.addEventListener('click', () => goToPage(state.pageIndex + 1));
+
+    el.toggleModeBtn.addEventListener('click', () => {
+      switchMode(state.mode === 'learn' ? 'quiz' : 'learn');
+    });
+
+    el.listenAgainQuizBtn.addEventListener('click', speakCurrentQuizRound);
+    el.playQuizAgainBtn.addEventListener('click', () => startQuizSession(true));
+    el.returnToBookBtn.addEventListener('click', () => switchMode('learn'));
+
+    document.querySelectorAll('.style-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.style-pill').forEach((p) => p.classList.remove('active'));
+        pill.classList.add('active');
+        state.quiz.style = pill.getAttribute('data-quiz-style') || 'mixed';
+        startQuizSession(true);
+      });
+    });
+
+    function updateVoiceIndicator() {
+      const voices = refreshAvailableVoices();
+      const hasId = voices.some((v) => v.lang && v.lang.toLowerCase().startsWith('id'));
+      const isLocalSandbox =
+        window.location.protocol === 'file:' || window.location.protocol === 'content:';
+
+      if (isLocalSandbox && voices.length === 0) {
+        el.voiceStatusText.textContent = '⚠️ File Lokal Terbatas — Buka via Chrome / Link Web';
+      } else if (hasId) {
+        el.voiceStatusText.textContent = 'Suara Bahasa Indonesia (id-ID) Siap';
+      } else if (voices.length > 0) {
+        el.voiceStatusText.textContent = 'Suara Perangkat Siap';
+      } else {
+        el.voiceStatusText.textContent = 'Buka di Chrome / Link Web agar Suara Bicara Aktif';
+      }
+    }
+
+    document.addEventListener(
+      'pointerdown',
+      () => {
+        unlockAudioContext();
+        unlockSpeechEngine();
+        refreshAvailableVoices();
+        updateVoiceIndicator();
+      },
+      { once: true }
+    );
+
+    if ('speechSynthesis' in window) {
+      refreshAvailableVoices();
+      updateVoiceIndicator();
+      if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+        window.speechSynthesis.onvoiceschanged = updateVoiceIndicator;
+      }
+    }
+
+    // Initial Render
+    renderCategoryStrip();
+    renderAnimalsGrid();
+    renderPageDotsAndNav();
+  </script>
+</body>
+</html>
